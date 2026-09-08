@@ -1,48 +1,22 @@
-<h1 align="center">Hi, I'm Greg 👋</h1>
-<p align="center">
-  <em>Senior software engineer (React · TypeScript · Three.js · AI) who also builds games, AI co-hosts, and the tooling behind my streams.</em>
-</p>
+# Gregorein
 
----
+Games, stream tools, and an AI co-host. Poznań.
 
-### 🧭 About
+Engineering CV and the measurable work: [gregbak.com](https://gregbak.com)
 
-11+ years shipping frontend & fullstack (React / TypeScript / Next.js / Three.js),
-with a sideline in real-time AI and 3D. I bring the same engineering rigor to games,
-AI systems, and live tooling — I like hard refactors, cozy systems, and real-time
-AI in equal measure.
+## Now
 
-- 🎮 Building my first **finished & released** game in Godot
-- 🤖 Building **Aileen**, a multi-agent AI co-host (RAG + TTS + Live2D)
-- 🐧 Daily-driver Linux, occasional OSS contributor
+- **Flör is Lava** (Godot/Redot) — cozy endless routing builder. Vertical slice done, demo heading to Steam soon.
+- **Aileen** — multi-agent co-host (RAG, STT+TTS, Live2D). Engine first.
+- **[gregore.in](https://gregore.in)** — gamedev, streams, the public face of this account.
 
-### 🛠️ What I'm building now
+## Public
 
-| Project | What it is | Status |
-| --- | --- | --- |
-| **Flör is Lava** | Cozy endless routing builder (Dorfromantik × Mini Metro), Godot | 🚧 vertical slice → Steam |
-| **FloatFightFury** | Party-brawler mayhem | 🌱 next up |
-| **Aileen** | Multi-agent AI co-host (RAG + TTS + Live2D) | 🔜 streams ~Aug 2026 |
-| **[gregore.in](https://gregore.in)** | One brand for gamedev + streaming + AI, on Next.js | 🚧 migrating |
+- Frontend audit of a YC startup. HN #1, Fast Company, then an Oxide and Friends episode. Write-up on [gregbak.com](https://gregbak.com).
+- [GodotVersion](https://github.com/Gregorein/GodotVersion) — git log to SemVer for Godot (23★).
+- [StreamPadWeb](https://github.com/Gregorein/StreamPadWeb) — stream tooling.
+- GNOME: [Oledwaita](https://github.com/Gregorein/Oledwaita), bits in [TilingShell](https://github.com/Gregorein/tilingshell).
+- [Moku](https://github.com/Gregorein/Moku) & [Tsunagu](https://github.com/Gregorein/Moku) contributions for better UX.
 
-### 📌 Selected work
 
-- 🔍 Solo technical audit of `ycombinator.com` — #1 on Hacker News, picked up by Fast Company *(more at [gregbak.com](https://gregbak.com))*
-- ⭐ **[GodotVersion](https://github.com/Gregorein/GodotVersion)** — git log → SemVer → Godot, automatically (GDScript)
-- 🔧 **[StreamPad](https://github.com/Gregorein/StreamPadWeb)** — stream tooling
-
-### 🧰 Stack
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=next.js&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?logo=three.js&logoColor=white)
-![Godot](https://img.shields.io/badge/Godot-478CBF?logo=godotengine&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-
-### 🌐 Where to find me
-
-[![Website](https://img.shields.io/badge/web-gregbak.com-0A0A0A)](https://gregbak.com)
-[![Creative](https://img.shields.io/badge/creative-gregore.in-10B981)](https://gregore.in)
-[![X](https://img.shields.io/badge/X-@Gregorein-1DA1F2?logo=x&logoColor=white)](https://x.com/Gregorein)
+[gregore.in](https://gregore.in) · [x.com/Gregorein](https://x.com/Gregorein) · [twitch.tv/gregorein](https://twitch.tv/gregorein)
